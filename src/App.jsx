@@ -1,0 +1,1 @@
+import BoatTowingPortal from './portal.jsx';export default function App(){return <BoatTowingPortal/>;}
